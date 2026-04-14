@@ -62,7 +62,7 @@ MIT — feel free to fork, star, and use in your portfolio.
 ## 👨‍💻 About the Author
 Hey, I’m Aman Raj, a student of Computer Science and Engineering
 
-💼 LinkedIn: [Amlan Mohanty](www.linkedin.com/in/amanraj4483)
+💼 LinkedIn: [Aman Raj](www.linkedin.com/in/amanraj4483)
 - Let’s connect professionally and grow your data career
 
 
